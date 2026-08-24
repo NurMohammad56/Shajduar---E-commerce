@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: #f2f0ec;
+  color: #1e1a17;
+}
+
+body {
+  font-family: 'Instrument Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: 'Archivo', sans-serif;
+}
+
+[lang='bn'],
+.lang-bn {
+  font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  letter-spacing: 0 !important;
+}
+
+.transition-shajduar {
+  transition: color 150ms ease, background-color 150ms ease, opacity 150ms ease, box-shadow 150ms ease;
+}
+
+/* checkbox skin for filters (square, ink fill + white check) */
+.chk {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #cfc9c0;
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+}
+.chk:checked {
+  background: #1e1a17;
+  border-color: #1e1a17;
+}
+.chk:checked::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 4px;
+  height: 8px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+::selection {
+  background: #c4623c;
+  color: #fff;
+}
